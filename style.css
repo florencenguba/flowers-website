@@ -1,0 +1,40 @@
+body {
+    background-color: beige;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+.site-header h1{
+    background-color: aliceblue;
+    color: rgb(69, 67, 17);
+    margin-bottom:  10px;
+    padding: 5px;
+    text-align: center;
+
+
+}
+.card {
+    background-color: antiquewhite;
+    padding: 5px;
+    border: solid rgb(69, 67, 17);
+    margin: 5px;
+    border: 20px;
+    width: fit-content;
+}
+.btn {
+    background-color:  rgb(69, 67, 17);
+    color: white;
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+}
+img {
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+}
+main {
+    display: flex;
+    gap: 90px;
+}
